@@ -2,7 +2,7 @@
 
 // foncdation
 @import url("@/assets/components/layers.scss");
-@import url("~/bulma/css/bulma.css") layer(framework);
+@import url("@/assets/bulma-subset.scss") layer(framework);
 @import url("@/assets/components/base.scss") layer(base);
 @import url("@/assets/components/highlights.scss") layer(base);
 
